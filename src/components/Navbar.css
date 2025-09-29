@@ -1,0 +1,232 @@
+.unity-sidebar {
+  width: 260px;
+  background: linear-gradient(180deg, #0a0f1f, #11142d);
+  color: #fff;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  left: 0;
+  top: 0;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.1);
+}
+
+.unity-sidebar-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.unity-sidebar-logo-img {
+  width: 45px;
+  height: 45px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.4);
+}
+
+.unity-sidebar-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0;
+  background: linear-gradient(90deg, #00eaff, #ff00c3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.unity-sidebar-plan {
+  font-size: 12px;
+  color: #00eaff;
+  margin: 0;
+}
+
+.unity-sidebar-menu {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 0;
+}
+
+.unity-sidebar-link {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  text-decoration: none;
+  color: #bbb;
+  font-size: 15px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.unity-sidebar-link svg {
+  flex-shrink: 0;
+}
+
+.unity-sidebar-link:hover {
+  background: rgba(0, 255, 255, 0.1);
+  color: #fff;
+  box-shadow: inset 0 0 10px rgba(0, 255, 255, 0.3);
+  transform: translateX(5px);
+}
+
+.arrow {
+  margin-left: auto;
+  transition: transform 0.3s ease;
+}
+
+.arrow.open {
+  transform: rotate(90deg);
+}
+
+.unity-sidebar-footer {
+  padding: 15px 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.unity-logout {
+  width: 100%;
+  background: linear-gradient(90deg, #ff004c, #ff0077);
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.unity-logout:hover {
+  background: linear-gradient(90deg, #ff335f, #ff1a88);
+  box-shadow: 0 0 12px rgba(255, 0, 102, 0.6);
+  transform: scale(1.05);
+}
+
+/* .unity-topbar {
+  height: 80px;
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  position: fixed;
+  top: 0;
+  left: 250px;
+  right: 0;
+  z-index: 900;
+}
+
+.crm-topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #555;
+}
+
+.crm-search {
+  border: none;
+  outline: none;
+  padding: 6px 10px;
+  background: #f1f5f9;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.crm-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.crm-icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #555;
+  padding: 6px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.crm-icon-btn:hover {
+  background: #f3f4f6;
+}
+
+.crm-checkin-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #e63946;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.crm-checkin-btn:hover {
+  background: #c92d3a;
+}
+.crm-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.crm-btn:hover {
+  background: #f9fafb;
+}
+
+.crm-btn.active {
+  border-color: #d0e0ff;
+  background: #f9fbff;
+}
+.crm-app {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: none;
+  font-weight: bold;
+  color: #fff;
+  cursor: pointer;
+}
+
+.crm-app.whatsapp {
+  background: #25d366;
+}
+
+.crm-app.ai {
+  background: #007bff;
+}
+ 
+.crm-profile {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.crm-logo {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+} */
